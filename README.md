@@ -1,0 +1,2 @@
+# Predictive_Modeling_Student_Performance
+This project applies predictive modeling to the Students Performance in Exams dataset to classify student mathematics proficiency (`math score >= 65`). It performs train-test splitting, builds preprocessing pipelines with one-hot encoding and feature scaling, trains and compares Logistic Regression and Decision Tree Classifier models using Accuracy, Precision, Recall, F1-score, and ROC-AUC, and interprets feature importance and decision rules to uncover actionable insights into student performance.
